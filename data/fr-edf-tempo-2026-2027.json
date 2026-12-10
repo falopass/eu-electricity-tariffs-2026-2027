@@ -1,0 +1,626 @@
+{
+  "meta": {
+    "country": "FR",
+    "market": "fr-FR",
+    "currency": "EUR",
+    "verified_date": "2026-12-02",
+    "effective_date": "2026-08-01",
+    "tariff_regime": "TRVE (Tarif Reglemente de Vente d'Electricite - EDF Tarif Bleu residentiel, France metropolitaine continentale, <= 36 kVA)",
+    "legal_basis": [
+      {
+        "title": "Decision du 29 juillet 2026 relative aux tarifs reglementes de vente de l'electricite applicables aux consommateurs residentiels en France metropolitaine continentale",
+        "reference": "JORFTEXT000054569470",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054569470"
+      },
+      {
+        "title": "Deliberation CRE n°2026-147 du 15 juillet 2026 portant proposition des TRVE",
+        "reference": "CRE-2026-147",
+        "url": "https://www.cre.fr/fileadmin/Documents/Deliberations/2026/260715_2026-147_TRVE.pdf"
+      },
+      {
+        "title": "Grille de prix EDF Tarif Bleu applicable au 1er aout 2026",
+        "reference": "EDF-Tarif-Bleu-2026-08-01",
+        "url": "https://particulier.edf.fr/fr/accueil/electricite-gaz/tarif-bleu.html",
+        "pdf_url": "https://particulier.edf.fr/content/dam/2-Actifs/Documents/Offres/Grille_prix_Tarif_Bleu.pdf"
+      },
+      {
+        "title": "Deliberation CRE n°2026-189 du 21 octobre 2026 sur les missions des gestionnaires de reseaux relatives aux tarifs a effacement de type Tempo",
+        "reference": "CRE-2026-189",
+        "url": "https://www.cre.fr/fileadmin/Documents/Deliberations/2026/261021_2026-189_algorithme_de_tirage_jours_Tempo.pdf"
+      }
+    ],
+    "notes": [
+      "Les abonnements mensuels TTC proviennent de la grille officielle EDF Tarif Bleu applicable au 1er aout 2026. Les colonnes cre_annual_ht_eur et cre_annual_ttc_eur proviennent directement des fichiers Open Data officiels de la CRE (Option_Base.csv, Option_HPHC.csv, Option_Tempo.csv).",
+      "Un ecart minime (0,1% a 0,6%) existe entre 12 x abonnement mensuel arrondi EDF et PART_FIXE_TTC publie par la CRE en raison des arrondis mensuels et de la CTA."
+    ]
+  },
+  "taxes_and_surcharges": {
+    "effective_date": "2026-08-01",
+    "accise_electricite_eur_kwh_ht": 0.03062,
+    "accise_electricite_eur_mwh_ht": 30.62,
+    "tva_abonnement_rate": 0.2,
+    "tva_consommation_rate": 0.2,
+    "cta_included_in_abonnement_ttc": true,
+    "surcharges_annual_ht_eur": {
+      "auto_producteur_avec_injection": 9.84,
+      "absence_compteur_linky": 40.08,
+      "absence_transmission_index_12_mois": 25.62
+    }
+  },
+  "tariffs": {
+    "base": {
+      "label": "Option Base",
+      "effective_date": "2026-08-01",
+      "extinction_notice": "Les puissances de 9 a 36 kVA inclus de l'option Base residentielle sont mises en extinction et ne sont plus disponibles a la souscription. Les clients 18 a 36 kVA n'ayant pas change d'option seront bascules vers HP/HC au 1er fevrier 2027 (Deliberation CRE n°2026-06).",
+      "powers_kva": {
+        "3": {
+          "available_for_new_subscription": true,
+          "status": "active",
+          "edf_monthly_ttc_eur": 12.13,
+          "edf_annual_ttc_eur": 145.56,
+          "cre_annual_ht_eur": 110.64,
+          "cre_annual_ttc_eur": 145.76,
+          "kwh_ttc_eur": 0.2001,
+          "kwh_ht_eur": 0.1361
+        },
+        "6": {
+          "available_for_new_subscription": true,
+          "status": "active",
+          "edf_monthly_ttc_eur": 15.86,
+          "edf_annual_ttc_eur": 190.32,
+          "cre_annual_ht_eur": 143.28,
+          "cre_annual_ttc_eur": 190.81,
+          "kwh_ttc_eur": 0.2001,
+          "kwh_ht_eur": 0.1361
+        },
+        "9": {
+          "available_for_new_subscription": false,
+          "status": "en_extinction",
+          "edf_monthly_ttc_eur": 19.88,
+          "edf_annual_ttc_eur": 238.56,
+          "cre_annual_ht_eur": 178.8,
+          "cre_annual_ttc_eur": 239.84,
+          "kwh_ttc_eur": 0.1985,
+          "kwh_ht_eur": 0.1348
+        },
+        "12": {
+          "available_for_new_subscription": false,
+          "status": "en_extinction",
+          "edf_monthly_ttc_eur": 23.76,
+          "edf_annual_ttc_eur": 285.12,
+          "cre_annual_ht_eur": 212.88,
+          "cre_annual_ttc_eur": 286.86,
+          "kwh_ttc_eur": 0.1985,
+          "kwh_ht_eur": 0.1348
+        },
+        "15": {
+          "available_for_new_subscription": false,
+          "status": "en_extinction",
+          "edf_monthly_ttc_eur": 27.4,
+          "edf_annual_ttc_eur": 328.8,
+          "cre_annual_ht_eur": 244.56,
+          "cre_annual_ttc_eur": 330.57,
+          "kwh_ttc_eur": 0.1985,
+          "kwh_ht_eur": 0.1348
+        },
+        "18": {
+          "available_for_new_subscription": false,
+          "status": "en_extinction_suppression_2027_02_01",
+          "edf_monthly_ttc_eur": 31.14,
+          "edf_annual_ttc_eur": 373.68,
+          "cre_annual_ht_eur": null,
+          "cre_annual_ttc_eur": null,
+          "kwh_ttc_eur": 0.1985,
+          "kwh_ht_eur": null
+        },
+        "24": {
+          "available_for_new_subscription": false,
+          "status": "en_extinction_suppression_2027_02_01",
+          "edf_monthly_ttc_eur": 39.14,
+          "edf_annual_ttc_eur": 469.68,
+          "cre_annual_ht_eur": null,
+          "cre_annual_ttc_eur": null,
+          "kwh_ttc_eur": 0.1985,
+          "kwh_ht_eur": null
+        },
+        "30": {
+          "available_for_new_subscription": false,
+          "status": "en_extinction_suppression_2027_02_01",
+          "edf_monthly_ttc_eur": 46.47,
+          "edf_annual_ttc_eur": 557.64,
+          "cre_annual_ht_eur": null,
+          "cre_annual_ttc_eur": null,
+          "kwh_ttc_eur": 0.1985,
+          "kwh_ht_eur": null
+        },
+        "36": {
+          "available_for_new_subscription": false,
+          "status": "en_extinction_suppression_2027_02_01",
+          "edf_monthly_ttc_eur": 53.88,
+          "edf_annual_ttc_eur": 646.56,
+          "cre_annual_ht_eur": null,
+          "cre_annual_ttc_eur": null,
+          "kwh_ttc_eur": 0.1985,
+          "kwh_ht_eur": null
+        }
+      }
+    },
+    "hphc": {
+      "label": "Option Heures Pleines / Heures Creuses",
+      "effective_date": "2026-08-01",
+      "notes": "Puissance 3 kVA ouverte a l'option HP/HC a compter du 1er aout 2026 (Deliberation CRE n°2026-147). Plages d'heures creuses (8h/jour) definies localement par Enedis.",
+      "kwh_ttc_eur": {
+        "hp": 0.2142,
+        "hc": 0.1589
+      },
+      "kwh_ht_eur": {
+        "hp": 0.1479,
+        "hc": 0.1018
+      },
+      "powers_kva": {
+        "3": {
+          "edf_monthly_ttc_eur": 12.13,
+          "edf_annual_ttc_eur": 145.56,
+          "cre_annual_ht_eur": 110.64,
+          "cre_annual_ttc_eur": 145.76
+        },
+        "6": {
+          "edf_monthly_ttc_eur": 15.86,
+          "edf_annual_ttc_eur": 190.32,
+          "cre_annual_ht_eur": 143.28,
+          "cre_annual_ttc_eur": 190.81
+        },
+        "9": {
+          "edf_monthly_ttc_eur": 19.88,
+          "edf_annual_ttc_eur": 238.56,
+          "cre_annual_ht_eur": 178.8,
+          "cre_annual_ttc_eur": 239.84
+        },
+        "12": {
+          "edf_monthly_ttc_eur": 23.76,
+          "edf_annual_ttc_eur": 285.12,
+          "cre_annual_ht_eur": 212.88,
+          "cre_annual_ttc_eur": 286.86
+        },
+        "15": {
+          "edf_monthly_ttc_eur": 27.4,
+          "edf_annual_ttc_eur": 328.8,
+          "cre_annual_ht_eur": 244.56,
+          "cre_annual_ttc_eur": 330.57
+        },
+        "18": {
+          "edf_monthly_ttc_eur": 31.14,
+          "edf_annual_ttc_eur": 373.68,
+          "cre_annual_ht_eur": 277.32,
+          "cre_annual_ttc_eur": 375.8
+        },
+        "24": {
+          "edf_monthly_ttc_eur": 39.14,
+          "edf_annual_ttc_eur": 469.68,
+          "cre_annual_ht_eur": 347.88,
+          "cre_annual_ttc_eur": 473.16
+        },
+        "30": {
+          "edf_monthly_ttc_eur": 46.47,
+          "edf_annual_ttc_eur": 557.64,
+          "cre_annual_ht_eur": 411.84,
+          "cre_annual_ttc_eur": 561.43
+        },
+        "36": {
+          "edf_monthly_ttc_eur": 53.88,
+          "edf_annual_ttc_eur": 646.56,
+          "cre_annual_ht_eur": 476.52,
+          "cre_annual_ttc_eur": 650.69
+        }
+      }
+    },
+    "tempo": {
+      "label": "Option Tempo",
+      "effective_date": "2026-08-01",
+      "minimum_power_kva": 6,
+      "notes": "Puissance 3 kVA indisponible. Abonnement 24 kVA distinct du 30 kVA depuis le 1er aout 2026 (Deliberation CRE n°2026-147).",
+      "kwh_ttc_eur": {
+        "bleu_hc": 0.1356,
+        "bleu_hp": 0.1654,
+        "blanc_hc": 0.1536,
+        "blanc_hp": 0.1921,
+        "rouge_hc": 0.1615,
+        "rouge_hp": 0.7295
+      },
+      "kwh_ht_eur": {
+        "bleu_hc": 0.0824,
+        "bleu_hp": 0.1072,
+        "blanc_hc": 0.0974,
+        "blanc_hp": 0.1295,
+        "rouge_hc": 0.104,
+        "rouge_hp": 0.5773
+      },
+      "powers_kva": {
+        "6": {
+          "edf_monthly_ttc_eur": 15.8,
+          "edf_annual_ttc_eur": 189.6,
+          "cre_annual_ht_eur": 142.68,
+          "cre_annual_ttc_eur": 189.98
+        },
+        "9": {
+          "edf_monthly_ttc_eur": 19.7,
+          "edf_annual_ttc_eur": 236.4,
+          "cre_annual_ht_eur": 177,
+          "cre_annual_ttc_eur": 237.34
+        },
+        "12": {
+          "edf_monthly_ttc_eur": 23.5,
+          "edf_annual_ttc_eur": 282,
+          "cre_annual_ht_eur": 210.24,
+          "cre_annual_ttc_eur": 283.21
+        },
+        "15": {
+          "edf_monthly_ttc_eur": 27.01,
+          "edf_annual_ttc_eur": 324.12,
+          "cre_annual_ht_eur": 240.72,
+          "cre_annual_ttc_eur": 325.28
+        },
+        "18": {
+          "edf_monthly_ttc_eur": 30.69,
+          "edf_annual_ttc_eur": 368.28,
+          "cre_annual_ht_eur": 272.76,
+          "cre_annual_ttc_eur": 369.49
+        },
+        "24": {
+          "edf_monthly_ttc_eur": 38.21,
+          "edf_annual_ttc_eur": 458.52,
+          "cre_annual_ht_eur": 338.64,
+          "cre_annual_ttc_eur": 460.41
+        },
+        "30": {
+          "edf_monthly_ttc_eur": 45.82,
+          "edf_annual_ttc_eur": 549.84,
+          "cre_annual_ht_eur": 405.36,
+          "cre_annual_ttc_eur": 552.48
+        },
+        "36": {
+          "edf_monthly_ttc_eur": 53.76,
+          "edf_annual_ttc_eur": 645.12,
+          "cre_annual_ht_eur": 475.32,
+          "cre_annual_ttc_eur": 649.02
+        }
+      }
+    },
+    "zen_fixe": {
+      "label": "EDF Zen Fixe",
+      "category_cre": "Offre a prix fixe (offre de marche EDF)",
+      "effective_date": "2026-10-01",
+      "verified_date": "2026-12-02",
+      "reference": "Zen Fixe - ZF12",
+      "fixed_kwh_ht_duration_months": 25,
+      "fixed_kwh_ht_summary": "Prix du kWh HT garanti fixe pendant 2 ans (2 ans et 1 mois a compter de la prise d'effet du contrat). L'abonnement HT reste revisable jusqu'a deux fois par an selon le TURPE, le mecanisme de capacite et les obligations reglementaires ; les taxes evoluent selon la loi. Offre sans engagement de duree.",
+      "source_url": "https://particulier.edf.fr/fr/accueil/electricite-gaz/zen-fixe.html",
+      "pdf_url": "https://particulier.edf.fr/content/dam/2-Actifs/Documents/Offres/Grille-prix-zen-fixe.pdf",
+      "fiche_url": "https://particulier.edf.fr/content/dam/2-Actifs/Documents/Offres/Fiche-descriptive-zen-fixe.pdf",
+      "base": {
+        "kwh_ttc_eur_3_6": 0.2082,
+        "kwh_ttc_eur_9_36": 0.2065,
+        "powers_kva": {
+          "3": {
+            "edf_monthly_ttc_eur": 12.13,
+            "edf_annual_ttc_eur": 145.56,
+            "kwh_ttc_eur": 0.2082
+          },
+          "6": {
+            "edf_monthly_ttc_eur": 15.86,
+            "edf_annual_ttc_eur": 190.32,
+            "kwh_ttc_eur": 0.2082
+          },
+          "9": {
+            "edf_monthly_ttc_eur": 19.88,
+            "edf_annual_ttc_eur": 238.56,
+            "kwh_ttc_eur": 0.2065
+          },
+          "12": {
+            "edf_monthly_ttc_eur": 23.76,
+            "edf_annual_ttc_eur": 285.12,
+            "kwh_ttc_eur": 0.2065
+          },
+          "15": {
+            "edf_monthly_ttc_eur": 27.4,
+            "edf_annual_ttc_eur": 328.8,
+            "kwh_ttc_eur": 0.2065
+          },
+          "18": {
+            "edf_monthly_ttc_eur": 31.14,
+            "edf_annual_ttc_eur": 373.68,
+            "kwh_ttc_eur": 0.2065
+          },
+          "24": {
+            "edf_monthly_ttc_eur": 39.14,
+            "edf_annual_ttc_eur": 469.68,
+            "kwh_ttc_eur": 0.2065
+          },
+          "30": {
+            "edf_monthly_ttc_eur": 46.47,
+            "edf_annual_ttc_eur": 557.64,
+            "kwh_ttc_eur": 0.2065
+          },
+          "36": {
+            "edf_monthly_ttc_eur": 53.88,
+            "edf_annual_ttc_eur": 646.56,
+            "kwh_ttc_eur": 0.2065
+          }
+        }
+      },
+      "hphc": {
+        "minimum_power_kva": 6,
+        "kwh_ttc_eur": {
+          "hp": 0.2231,
+          "hc": 0.165
+        },
+        "powers_kva": {
+          "6": {
+            "edf_monthly_ttc_eur": 15.86,
+            "edf_annual_ttc_eur": 190.32
+          },
+          "9": {
+            "edf_monthly_ttc_eur": 19.88,
+            "edf_annual_ttc_eur": 238.56
+          },
+          "12": {
+            "edf_monthly_ttc_eur": 23.76,
+            "edf_annual_ttc_eur": 285.12
+          },
+          "15": {
+            "edf_monthly_ttc_eur": 27.4,
+            "edf_annual_ttc_eur": 328.8
+          },
+          "18": {
+            "edf_monthly_ttc_eur": 31.14,
+            "edf_annual_ttc_eur": 373.68
+          },
+          "24": {
+            "edf_monthly_ttc_eur": 39.14,
+            "edf_annual_ttc_eur": 469.68
+          },
+          "30": {
+            "edf_monthly_ttc_eur": 46.47,
+            "edf_annual_ttc_eur": 557.64
+          },
+          "36": {
+            "edf_monthly_ttc_eur": 53.88,
+            "edf_annual_ttc_eur": 646.56
+          }
+        }
+      }
+    },
+    "ejp": {
+      "label": "Option EJP (Effacement Jours de Pointe)",
+      "effective_date": "2026-08-01",
+      "verified_date": "2026-12-02",
+      "status": "en_extinction",
+      "available_for_new_subscription": false,
+      "closed_since_year": 1998,
+      "source_url": "https://particulier.edf.fr/fr/accueil/gestion-contrat/options/ejp/details.html",
+      "faq_url": "https://particulier.edf.fr/fr/accueil/aide-contact/faq/offre-electricite-gaz/jours-ejp.html",
+      "pdf_url": "https://particulier.edf.fr/content/dam/2-Actifs/Documents/Offres/Grille_prix_EJP.pdf",
+      "rules_summary": "Option historique du Tarif Bleu fermee aux nouvelles souscriptions. 343 jours normaux par an et 22 jours de Pointe Mobile entre le 1er novembre et le 31 mars, de 7h a 1h le lendemain (18 h de pointe, 6 h normales de 1h a 7h). Les jours EJP peuvent tomber le week-end, un jour ferie ou etre consecutifs. Toute modification du contrat entraine la perte definitive de l'option.",
+      "peak_days": 22,
+      "normal_days": 343,
+      "peak_hours_per_peak_day": 18,
+      "normal_hours_per_peak_day": 6,
+      "peak_window": "07:00-01:00",
+      "normal_window_on_peak_day": "01:00-07:00",
+      "kwh_ttc_eur": {
+        "normal": 0.1789,
+        "pointe_mobile": 0.4324
+      },
+      "powers_kva": {
+        "9": {
+          "edf_monthly_ttc_eur": 19.52,
+          "edf_annual_ttc_eur": 234.24
+        },
+        "12": {
+          "edf_monthly_ttc_eur": 23.14,
+          "edf_annual_ttc_eur": 277.68
+        },
+        "15": {
+          "edf_monthly_ttc_eur": 26.81,
+          "edf_annual_ttc_eur": 321.72
+        },
+        "18": {
+          "edf_monthly_ttc_eur": 30.37,
+          "edf_annual_ttc_eur": 364.44
+        },
+        "36": {
+          "edf_monthly_ttc_eur": 52.6,
+          "edf_annual_ttc_eur": 631.2
+        }
+      }
+    }
+  },
+  "next_tariff_revision": {
+    "target_date": "2027-02-01",
+    "status": "pending_official_publication",
+    "published_grid": null,
+    "documentary_scope": [
+      "Aucune deliberation tarifaire CRE pour le 1er fevrier 2027 n'est publiee au 2026-12-02 (la proposition annuelle CRE est habituellement publiee mi-janvier).",
+      "Deliberation CRE n°2026-06 (14/01/2026) : la CRE indique qu'elle poursuivra le rapprochement entre l'option Tempo et son empilement des couts de maniere lissee au premier mouvement tarifaire de 2027, tout en veillant a conserver son attractivite.",
+      "Deliberation CRE n°2026-147 (15/07/2026) : le reliquat de l'ancien mecanisme de capacite et les rattrapages au titre du realise 2026 seront couverts lors du mouvement de fevrier 2027.",
+      "Consultation publique CRE n°2026-11 (22/05/2026, 2e volet) : evolutions de methode de construction des TRVE applicables entre le 1er fevrier 2027 et le 1er fevrier 2028."
+    ]
+  },
+  "tempo_calendar_rules": {
+    "timezone": "Europe/Paris",
+    "season_start_mm_dd": "09-01",
+    "season_end_mm_dd": "08-31",
+    "current_season": "2026-2027",
+    "tempo_day_boundary": {
+      "start_local_time": "06:00",
+      "end_local_time_next_day": "06:00",
+      "hp_window": "06:00-22:00",
+      "hc_window": "22:00-06:00",
+      "hp_hours_per_day": 16,
+      "hc_hours_per_day": 8,
+      "midnight_to_06h_attribution": "Les consommations entre 00:00 et 06:00 (heure locale) appartiennent aux Heures Creuses de la couleur Tempo de la veille.",
+      "exempt_from_enedis_afternoon_hc_reform": true
+    },
+    "day_quotas": {
+      "bleu": {
+        "days_non_leap_year": 300,
+        "days_leap_year": 301,
+        "period": "Toute l'annee (1er septembre au 31 aout)",
+        "mandatory_days": "Tous les dimanches sont obligatoirement bleus."
+      },
+      "blanc": {
+        "days": 43,
+        "period": "Toute l'annee (1er septembre au 31 aout)",
+        "excluded_days": [
+          "dimanche"
+        ]
+      },
+      "rouge": {
+        "days": 22,
+        "period_start_mm_dd": "11-01",
+        "period_end_mm_dd": "03-31",
+        "allowed_weekdays": [
+          "lundi",
+          "mardi",
+          "mercredi",
+          "jeudi",
+          "vendredi"
+        ],
+        "excluded_days": [
+          "samedi",
+          "dimanche",
+          "jours feries nationaux",
+          "24 decembre (exclu a compter du 2026-11-01 par Deliberation CRE n°2026-189)",
+          "31 decembre (exclu a compter du 2026-11-01 par Deliberation CRE n°2026-189)"
+        ],
+        "max_consecutive_weekdays": 5,
+        "algorithm_reform_2026_11_01": {
+          "legal_basis": "Deliberation CRE n°2026-189 du 21 octobre 2026",
+          "effective_date": "2026-11-01",
+          "method": "Alignement sur l'algorithme de tirage des jours PP (Periode de Pointe du mecanisme de capacite) avec tunnel mensuel et courbe guide.",
+          "nov_dec_target_days": 6,
+          "publication_notice_current": "J-1 a 10h30 sur le site public de RTE (affiche chez EDF des 11h00).",
+          "publication_notice_from_2027_11_01": "Au plus tard 1 heure apres le tirage du jour PP par RTE (potentiellement des J-2 avant 12h00)."
+        }
+      }
+    }
+  },
+  "live_api_endpoints": {
+    "public_no_auth": {
+      "provider": "api-couleur-tempo.fr (miroir communautaire des donnees RTE et data.gouv.fr)",
+      "source_repo": "https://github.com/jbromain/rte-tempo",
+      "docs_url": "https://www.api-couleur-tempo.fr/api",
+      "verified_date": "2026-12-02",
+      "http_status": 200,
+      "cors_allow_origin": "*",
+      "required_header": "Accept: application/json",
+      "endpoints": {
+        "today": "https://www.api-couleur-tempo.fr/api/jourTempo/today",
+        "tomorrow": "https://www.api-couleur-tempo.fr/api/jourTempo/tomorrow",
+        "yesterday": "https://www.api-couleur-tempo.fr/api/jourTempo/yesterday",
+        "by_date": "https://www.api-couleur-tempo.fr/api/jourTempo/{YYYY-MM-DD}",
+        "history": "https://www.api-couleur-tempo.fr/api/joursTempo",
+        "stats": "https://www.api-couleur-tempo.fr/api/stats",
+        "tarifs": "https://www.api-couleur-tempo.fr/api/tarifs",
+        "now": "https://www.api-couleur-tempo.fr/api/now"
+      },
+      "code_jour_mapping": {
+        "0": "Inconnu",
+        "1": "Bleu",
+        "2": "Blanc",
+        "3": "Rouge"
+      },
+      "live_snapshot_2026_12_02": {
+        "today": {
+          "dateJour": "2026-12-02",
+          "codeJour": 2,
+          "periode": "2026-2027",
+          "libCouleur": "Blanc"
+        },
+        "tomorrow": {
+          "dateJour": "2026-12-03",
+          "codeJour": 0,
+          "periode": "2026-2027",
+          "libCouleur": "Inconnu"
+        },
+        "stats": {
+          "periode": "2026-2027",
+          "bissextile": false,
+          "dernierJourInclus": "2026-12-02",
+          "joursBleusConsommes": 83,
+          "joursBlancsConsommes": 8,
+          "joursRougesConsommes": 2,
+          "joursBleusRestants": 217,
+          "joursBlancsRestants": 35,
+          "joursRougesRestants": 20
+        },
+        "tarifs": {
+          "bleuHC": 0.1356,
+          "bleuHP": 0.1654,
+          "blancHC": 0.1536,
+          "blancHP": 0.1921,
+          "rougeHC": 0.1615,
+          "rougeHP": 0.7295,
+          "dataGouvId": 120,
+          "dateDebut": "2026-08-01"
+        }
+      }
+    },
+    "official_primary_backend": {
+      "provider": "RTE Data Portal (Tempo Like Supply Contract)",
+      "catalog_url": "https://data.rte-france.com/catalog/-/api/consumption/Tempo-Like-Supply-Contract/v1.1",
+      "visualization_url": "https://www.services-rte.com/en/view-data-published-by-rte/schedule-of-Tempo-type-supply-offerings.html",
+      "auth_mode": "OAuth 2.0 (compte gratuit RTE Data Portal, usage backend/cron uniquement)"
+    }
+  },
+  "enedis_linky_csv_schema": {
+    "portal_url": "https://mon-compte-particulier.enedis.fr/",
+    "export_path_ui": "Suivre mes mesures -> Telecharger mes donnees -> Consommation horaire (Courbe de charge)",
+    "prerequisite": "Activer l'enregistrement et la collecte de la consommation horaire dans Gerer l'acces a mes donnees.",
+    "filename_pattern": "Enedis_Conso_Heure_YYYYMMDD-YYYYMMDD_<PRM_14_DIGITS>.csv",
+    "encoding": "UTF-8 (gerer BOM UTF-8 optionnel et guillemets doubles optionnels)",
+    "delimiter": ";",
+    "structure": {
+      "line_1_metadata_header": [
+        "Identifiant PRM",
+        "Type de donnees",
+        "Date de debut",
+        "Date de fin",
+        "Grandeur physique",
+        "Grandeur metier",
+        "Etape metier",
+        "Unite",
+        "Pas en minutes"
+      ],
+      "line_2_metadata_values_example": {
+        "Identifiant PRM": "14 chiffres (ex. 12345678909876)",
+        "Type de donnees": "Courbe de charge",
+        "Date de debut": "DD/MM/YYYY",
+        "Date de fin": "DD/MM/YYYY",
+        "Grandeur physique": "EA (Energie active)",
+        "Grandeur metier": "CONS",
+        "Etape metier": "BRUT",
+        "Unite": "W",
+        "Pas en minutes": "30 ou 60 (peut etre vide : deduire alors par difference entre deux Horodate consecutives)"
+      },
+      "line_3_data_header": [
+        "Horodate",
+        "Valeur"
+      ],
+      "line_4_plus_data_rows": {
+        "Horodate_format": "ISO-8601 avec fuseau horaire (ex. 2021-12-31T00:30:00+01:00 ou +02:00 en heure d'ete)",
+        "Horodate_semantics": "Enedis horodate la FIN de la periode de mesure (ex. 00:30:00 au pas de 30 min couvre 00:00:00 -> 00:30:00).",
+        "Valeur_unit": "W (puissance moyenne en Watts sur le pas de temps)",
+        "kwh_conversion_formula": "kWh = (Valeur_W / 1000) * (pas_minutes / 60)",
+        "kwh_conversion_30min_example": "kWh = Valeur_W * 0.5 / 1000"
+      }
+    },
+    "parser_edge_cases": [
+      "Certains exports Enedis ajoutent des champs vides terminaux (';;;;;;') sur les lignes de donnees : supprimer les colonnes vides en fin de ligne avant validation.",
+      "Ignorer les lignes ou Valeur est vide (donnees manquantes compteur Linky).",
+      "Pour l'imputation Tempo, calculer l'instant de debut d'intervalle (Horodate - pas_minutes) en Europe/Paris : tout intervalle dans 00:00-06:00 appartient aux HC de la couleur Tempo du jour calendaire precedent.",
+      "Detecter si Type de donnees != 'Courbe de charge' ou Unite == 'Wh' (export d'index quotidien incompatible avec une ventilation HP/HC exacte) et afficher un message explicatif.",
+      "Le portail Enedis moderne propose egalement des exports .xlsx (consommation demi-horaire) et EDF Suivi Conso propose 'mes-puissances-atteintes-30min-*.csv' comme formats complementaires possibles."
+    ]
+  }
+}

@@ -1,0 +1,560 @@
+{
+  "meta": {
+    "country": "NL",
+    "market": "nl-NL",
+    "currency": "EUR",
+    "verified_date": "2026-12-02",
+    "saldering_end_date": "2027-01-01",
+    "legal_basis": [
+      {
+        "title": "Wet van 18 december 2024 tot wijziging van enkele wetten ter uitvoering van de beeindiging van de salderingsregeling voor elektriciteit en enkele technische wijzigingen",
+        "reference": "Staatsblad 2025, nr. 17 (Kamerstuk 36.611)",
+        "published_date": "2025-01-29",
+        "effective_date": "2027-01-01",
+        "url": "https://zoek.officielebekendmakingen.nl/stb-2025-17.html"
+      },
+      {
+        "title": "Rijksoverheid - Salderingsregeling stopt in 2027",
+        "url": "https://www.rijksoverheid.nl/themas/klimaat-milieu-en-natuur/energie-thuis/salderingsregeling"
+      },
+      {
+        "title": "ACM ConsuWijzer - Salderen en terugleveren",
+        "url": "https://consument.acm.nl/elektriciteit-en-gas/duurzame-energie/wat-is-salderen"
+      },
+      {
+        "title": "ACM - Brief aan alle vergunninghoudende leveranciers (zaaknummer ACM/25/199058)",
+        "published_date": "2026-08-05",
+        "url": "https://www.acm.nl/system/files/documents/brief-aan-alle-vergunninghoudende-leveranciers.pdf"
+      },
+      {
+        "title": "ACM Energiemonitor - Einde salderingsregeling goed moment om energiecontract te controleren",
+        "published_date": "2026-11-12",
+        "url": "https://www.acm.nl/nl/publicaties/energiemonitor-acm-einde-salderingsregeling-goed-moment-om-energiecontract-te-controleren"
+      }
+    ]
+  },
+  "salderingsregeling_rules": {
+    "confirmed_end_date": "2027-01-01",
+    "last_day_of_statutory_saldering": "2026-12-31",
+    "phase_out_schedule": false,
+    "post_2027_rules": {
+      "netting_allowed_statutorily": false,
+      "grid_consumption_taxation": "Vanaf 2027-01-01 betaalt de afnemer energiebelasting en 21% btw over alle van het net afgenomen kWh.",
+      "direct_self_consumption_taxation": "Over zelf opgewekte en direct verbruikte stroom worden geen energiebelasting, btw of terugleverkosten betaald.",
+      "minimum_terugleververgoeding": {
+        "applies_from": "2027-01-01",
+        "applies_until_exclusive": "2030-01-01",
+        "statutory_floor_pct_of_bare_delivery_tariff": 50,
+        "statutory_article": "Energiewet artikel 2.34, lid 9 (Stb. 2025, 17)",
+        "base_definition": "Kaal leveringstarief (overeengekomen leveringstarief voor stroom exclusief energiebelasting en btw).",
+        "applies_to": "Alle teruggeleverde hernieuwbare elektriciteit bij een gecombineerde leverings- en terugleveringsovereenkomst.",
+        "monthly_weighted_average_non_negative_rule": "Energiewet artikel 2.34, lid 7: de redelijke vergoeding voor een actieve afnemer met een kleine aansluiting kan gemiddeld gewogen over een maand niet worden vastgesteld op een negatief bedrag."
+      },
+      "terugleverkosten_rules": {
+        "statutory_article": "Energiewet artikel 2.34, lid 6 en lid 8 (Stb. 2025, 17)",
+        "cost_causation_rule": "Alleen kosten die direct gerelateerd zijn aan het terugleveren mogen in rekening worden gebracht, uitsluitend bij actieve afnemers die terugleveren.",
+        "transparency_obligation_from_2027_01_01": "Leveranciers moeten bij het contractaanbod uitleggen hoe terugleverkosten worden berekend en op de factuur de kosten per teruggeleverde kWh tonen.",
+        "net_outcome_warning": "Rijksoverheid en ACM ConsuWijzer bevestigen expliciet dat terugleververgoeding en terugleverkosten met elkaar worden verrekend; wanneer terugleverkosten hoger zijn dan de vergoeding, kan netto terugleveren 0 euro opleveren of geld kosten.",
+        "supervisor": "Autoriteit Consument en Markt (ACM)"
+      },
+      "mid_contract_transition_rules": {
+        "split_billing_required": true,
+        "split_date": "2027-01-01",
+        "unilateral_change_notice_days": 30,
+        "fee_free_cancellation_on_unilateral_change": true,
+        "legal_reference": "Stb. 2025, 17 artikel IVa & ACM brief ACM/25/199058 (2026-08-05)"
+      }
+    }
+  },
+  "electricity_taxes": {
+    "btw_rate": 0.21,
+    "year_2026_official": {
+      "status": "official_published",
+      "source_url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/overige_belastingen/belastingen_op_milieugrondslag/energiebelasting/energiebelasting",
+      "energiebelasting_eur_kwh_excl_btw": {
+        "bracket_0_to_2900_kwh": 0.09161,
+        "bracket_2901_to_10000_kwh": 0.09161,
+        "bracket_10001_to_50000_kwh": 0.06671
+      },
+      "energiebelasting_eur_kwh_incl_btw_0_to_10000": 0.1108481,
+      "belastingvermindering_eur_year_excl_btw": 519.8,
+      "belastingvermindering_eur_year_incl_btw": 628.958
+    },
+    "year_2027": {
+      "status": "pending_official_publication",
+      "published_final_rates": null,
+      "documentary_scope": {
+        "prinsjesdag_sleuteltabel_2027_url": "https://www.rijksoverheid.nl/site/binaries/site-content/collections/documents/2026/09/15/fiscale-sleuteltabel-2027/fiscale-sleuteltabel-2027.pdf",
+        "prinsjesdag_proposal_eb_0_to_10000_eur_kwh_excl_btw": 0.088,
+        "prinsjesdag_proposal_belastingvermindering_eur_year_excl_btw": 519.58,
+        "tweede_kamer_amendment_46_grinwis_url": "https://www.eerstekamer.nl/9370000/1/j9vvkfvj6b325az/vn2lfktgbpo2/f=y.pdf",
+        "amendment_note": "Op 12 november 2026 heeft de Tweede Kamer amendement 46 (Grinwis) bij het Belastingplan 2027 aangenomen (voorstel -0,3 eurocent op schijf 1 en 2 elektriciteit voor indexatie). Per 2026-12-02 in afwachting van definitieve aanname door de Eerste Kamer en publicatie in het Staatsblad / bij de Belastingdienst."
+      }
+    }
+  },
+  "documented_suppliers": {
+    "acm_market_note": {
+      "source_url": "https://www.acm.nl/nl/publicaties/energiemonitor-acm-einde-salderingsregeling-goed-moment-om-energiecontract-te-controleren",
+      "published_date": "2026-11-12",
+      "summary": "ACM neemt terugleverkosten vanaf november 2026 op in de maandelijkse Energiemonitor en verwacht dat terugleverkosten na 2027-01-01 dalen omdat salderingskosten vervallen, terwijl onbalans- en profileringskosten blijven bestaan."
+    },
+    "suppliers": [
+      {
+        "name": "Essent",
+        "contract_types": [
+          "vast",
+          "variabel"
+        ],
+        "source_urls": [
+          "https://www.essent.nl/zonnepanelen/kosten/terugleverkosten",
+          "https://www.essent.nl/zonnepanelen/salderen-terugleveren/salderingsregeling-2027",
+          "https://www.essent.nl/zonnepanelen/salderen-terugleveren/salderingsregeling-2027/voorbeeld-meer-teruglevering"
+        ],
+        "pre_2027_model": "Staffels (schalen per jaarlijkse teruglevering, geldig per 2025-01-01 incl. btw)",
+        "pre_2027_surplus_terugleververgoeding_eur_kwh": 0.15,
+        "pre_2027_documented_tiers_incl_btw": [
+          {
+            "range_kwh": "0-250",
+            "eur_per_day": 0,
+            "eur_per_month": 0
+          },
+          {
+            "range_kwh": "251-500",
+            "eur_per_day": 0.13367,
+            "eur_per_month": 4.07
+          },
+          {
+            "range_kwh": "501-750",
+            "eur_per_day": 0.22277,
+            "eur_per_month": 6.78
+          },
+          {
+            "range_kwh": "751-1000",
+            "eur_per_day": 0.31148,
+            "eur_per_month": 9.47
+          },
+          {
+            "range_kwh": "1001-1250",
+            "eur_per_day": 0.40059,
+            "eur_per_month": 12.19
+          },
+          {
+            "range_kwh": "1251-1500",
+            "eur_per_day": 0.4897,
+            "eur_per_month": 14.9
+          },
+          {
+            "range_kwh": "1501-1750",
+            "eur_per_day": 0.57882,
+            "eur_per_month": 17.61
+          },
+          {
+            "range_kwh": "1751-2000",
+            "eur_per_day": 0.66792,
+            "eur_per_month": 20.32
+          },
+          {
+            "range_kwh": "2001-2250",
+            "eur_per_day": 0.75702,
+            "eur_per_month": 23.03
+          },
+          {
+            "range_kwh": "2251-2500",
+            "eur_per_day": 0.84574,
+            "eur_per_month": 25.73
+          },
+          {
+            "range_kwh": "2501-2750",
+            "eur_per_day": 0.93485,
+            "eur_per_month": 28.44
+          },
+          {
+            "range_kwh": "2751-3000",
+            "eur_per_day": 1.02396,
+            "eur_per_month": 31.15
+          },
+          {
+            "range_kwh": "3001-3250",
+            "eur_per_day": 1.11307,
+            "eur_per_month": 33.86
+          },
+          {
+            "range_kwh": "3251-3500",
+            "eur_per_day": 1.20217,
+            "eur_per_month": 36.57
+          }
+        ],
+        "post_2027_model": "Overgang van schalen naar variabel tarief per teruggeleverde kWh; terugleververgoeding op alle teruggeleverde kWh.",
+        "post_2027_illustrative_example_from_essent": {
+          "status": "illustrative_supplier_example",
+          "feed_in_kwh": 3200,
+          "terugleverkosten_eur_excl_btw": 142,
+          "implied_terugleverkosten_eur_kwh_excl_btw": 0.044375,
+          "terugleververgoeding_eur_excl_btw": 200,
+          "implied_terugleververgoeding_eur_kwh_excl_btw": 0.0625
+        }
+      },
+      {
+        "name": "Vattenfall",
+        "contract_types": [
+          "vast",
+          "variabel",
+          "dynamisch (FlexPrijs)"
+        ],
+        "source_urls": [
+          "https://www.vattenfall.nl/zonnepanelen/vaste-terugleverkosten",
+          "https://www.vattenfall.nl/zonnepanelen/terugleververgoeding",
+          "https://www.vattenfall.nl/zonnepanelen/salderen/salderingsregeling-2027/",
+          "https://www.vattenfall.nl/media/_0vattenfall/voorwaarden/algemene-tarieven/vaste-terugleverkosten-18145"
+        ],
+        "pre_2027_model": "Vaste terugleverkosten in schalen vanaf >500 kWh (tarief 2026 per 2026-05-01, geverifieerd 2026-12-02: <=500 kWh € 0, 500-750 kWh € 70/jaar, 1.750-2.000 kWh € 231/jaar, 2.750-3.000 kWh € 354/jaar, 3.000-3.500 kWh € 402/jaar incl. btw); € 0 vaste terugleverkosten op dynamisch contract FlexPrijs en vaste contracten gestart voor 2024-07-01.",
+        "pre_2027_documented_tiers_incl_btw": [
+          {
+            "range_kwh": "0-500",
+            "eur_per_year": 0
+          },
+          {
+            "range_kwh": "500-750",
+            "eur_per_year": 70
+          },
+          {
+            "range_kwh": "750-1000",
+            "eur_per_year": 102
+          },
+          {
+            "range_kwh": "1750-2000",
+            "eur_per_year": 231
+          },
+          {
+            "range_kwh": "2750-3000",
+            "eur_per_year": 354
+          },
+          {
+            "range_kwh": "3000-3500",
+            "eur_per_year": 402
+          },
+          {
+            "range_kwh": "3500-4000",
+            "eur_per_year": 462
+          },
+          {
+            "range_kwh": "4500-5000",
+            "eur_per_year": 586
+          }
+        ],
+        "post_2027_model": "Overgang naar variabele terugleverkosten per kWh en terugleververgoeding per kWh (>=50% kaal leveringstarief) voor alle teruggeleverde stroom; tarieven 2027 contractspecifiek in persoonlijk aanbod / Mijn Vattenfall (minimaal 30 dagen vooraf aangekondigd bij wijziging)."
+      },
+      {
+        "name": "Eneco",
+        "contract_types": [
+          "vast",
+          "variabel",
+          "dynamisch"
+        ],
+        "source_urls": [
+          "https://www.eneco.nl/klantenservice/terugleverkosten/",
+          "https://www.eneco.nl/klantenservice/einde-salderen/",
+          "https://www.eneco.nl/klantenservice/einde-salderen/rekenvoorbeelden/",
+          "https://www.eneco.nl/klantenservice/dynamisch-energiecontract/dynamisch-en-terugleveren/"
+        ],
+        "pre_2027_model": "Vast tarief per teruggeleverde kWh (geen staffels), contractspecifiek in Mijn Eneco (tarief 2026 in illustratief rekenvoorbeeld peildatum 2026-02-25: € 0,13329/kWh incl. btw). Dynamisch contract: uurmarktprijs minus verkoopvergoeding over netto overschot.",
+        "post_2027_model": "Blijft werken met tarief per teruggeleverde kWh + terugleververgoeding (>=50% kaal leveringstarief excl. EB en btw) over alle teruggeleverde stroom; exacte 2027-tarieven contractspecifiek in persoonlijk aanbod.",
+        "post_2027_illustrative_example_from_eneco": {
+          "status": "illustrative_supplier_example",
+          "reference_date": "2026-02-25",
+          "terugleverkosten_2026_eur_kwh_incl_btw": 0.13329,
+          "terugleverkosten_2027_est_eur_kwh_incl_btw": 0.03865,
+          "terugleververgoeding_2027_est_eur_kwh_excl_btw": 0.05058
+        }
+      },
+      {
+        "name": "Budget Energie",
+        "contract_types": [
+          "vast",
+          "variabel",
+          "dynamisch"
+        ],
+        "source_urls": [
+          "https://www.budgetthuis.nl/energie/terugleverkosten",
+          "https://www.budgetthuis.nl/energie/klantenservice/groene-stroom/terugleveren-salderen/salderingsregeling-2027"
+        ],
+        "pre_2027_model": "Vaste terugleverkosten per dag in schalen (tarief 2026 per 2025-12-16, geverifieerd 2026-12-02: 0-5 kWh € 0, 5-500 kWh € 2/mnd, 1.500-2.000 kWh € 14/mnd, 2.500-3.000 kWh € 21,50/mnd, 3.000-3.500 kWh € 26,50/mnd incl. btw; overschot boven jaarverbruik telt pre-2027 niet mee voor schaalindeling). Dynamisch contract: € 0 terugleverkosten.",
+        "pre_2027_documented_tiers_incl_btw": [
+          {
+            "range_kwh": "0-5",
+            "eur_per_day": 0,
+            "eur_per_month": 0
+          },
+          {
+            "range_kwh": "5-500",
+            "eur_per_day": 0.07,
+            "eur_per_month": 2
+          },
+          {
+            "range_kwh": "500-1000",
+            "eur_per_day": 0.2,
+            "eur_per_month": 6
+          },
+          {
+            "range_kwh": "1500-2000",
+            "eur_per_day": 0.46,
+            "eur_per_month": 14
+          },
+          {
+            "range_kwh": "2500-3000",
+            "eur_per_day": 0.71,
+            "eur_per_month": 21.5
+          },
+          {
+            "range_kwh": "3000-3500",
+            "eur_per_day": 0.87,
+            "eur_per_month": 26.5
+          },
+          {
+            "range_kwh": "3500-4000",
+            "eur_per_day": 1.04,
+            "eur_per_month": 31.5
+          },
+          {
+            "range_kwh": "4500-5000",
+            "eur_per_day": 1.38,
+            "eur_per_month": 42
+          }
+        ],
+        "post_2027_model": "Overgang van dagschalen naar terugleverkosten per teruggeleverde kWh + vergoeding van minimaal 50% van het kale leveringstarief.",
+        "post_2027_illustrative_example_from_budget": {
+          "status": "illustrative_supplier_example",
+          "bare_tariff_eur_kwh": 0.1,
+          "import_tariff_incl_tax_eur_kwh": 0.24,
+          "terugleververgoeding_eur_kwh": 0.05,
+          "terugleverkosten_eur_kwh": 0.045
+        }
+      },
+      {
+        "name": "Greenchoice",
+        "contract_types": [
+          "vast",
+          "variabel"
+        ],
+        "source_urls": [
+          "https://www.greenchoice.nl/klantenservice/terugleverkosten",
+          "https://www.greenchoice.nl/zonnepanelen/terugleververgoeding"
+        ],
+        "pre_2027_model": "Tarief per teruggeleverde kWh over alle niet direct verbruikte zonnestroom; exact tarief contractspecifiek via adresaanbod / Mijn Greenchoice.",
+        "post_2027_model": "Tarief per teruggeleverde kWh gecombineerd met wettelijke terugleververgoeding na 2027-01-01."
+      },
+      {
+        "name": "ANWB Energie",
+        "contract_types": [
+          "dynamisch"
+        ],
+        "source_urls": [
+          "https://www.anwb.nl/energie/dynamisch-energiecontract-zonnepanelen",
+          "https://www.anwb.nl/energie/hoe-werkt-anwb-energie",
+          "https://www.anwb.nl/energie/negatieve-stroomprijzen"
+        ],
+        "dynamic_pricing_model": "Actuele EPEX-uurprijs zonder aparte terugleverkosten (€ 0). Tarief 2026 (geverifieerd 2026-12-02): € 0,018/kWh inkoopkosten en € 8,50/maand vaste leveringskosten stroom. Uurtarieven volgende dag rond 15:00 bekend. Bij negatieve kale stroomprijs kan de terugleververgoeding in dat uur negatief worden.",
+        "post_2027_model": "Geen saldering meer vanaf 2027-01-01; terugleververgoeding volgt de actuele marktprijs per uur zonder aparte terugleverkosten.",
+        "verified_2026_fees": {
+          "status": "tarief_2026_verified_2026_12_02",
+          "inkoopvergoeding_eur_kwh": 0.018,
+          "vaste_leveringskosten_stroom_eur_month": 8.5,
+          "terugleverkosten_eur_kwh": 0
+        },
+        "documented_negative_price_hours_nl": {
+          "source_updated_through": "2026-08-28",
+          "hours_2024": 255,
+          "hours_2025": 212,
+          "hours_2026_ytd_aug28": 125
+        }
+      },
+      {
+        "name": "Frank Energie",
+        "contract_types": [
+          "dynamisch"
+        ],
+        "source_urls": [
+          "https://www.frankenergie.nl/nl/kennisbank/zonnepanelen/terugleververgoeding",
+          "https://www.frankenergie.nl/nl/kennisbank/dynamisch-energiecontract/dynamisch-energie-contract-terugleveren"
+        ],
+        "dynamic_pricing_model": "Actuele uur-/kwartiermarktprijs (EPEX) zonder terugleverkostenschalen (€ 0 op dynamisch contract); tarief 2026 (geverifieerd 2026-12-02): € 0,0182/kWh inkoopvergoeding voor teruglevering, met optioneel Slim Terugleveren (automatisch afschakelen omvormer bij negatieve prijzen).",
+        "post_2027_model": "Vanaf 2027-01-01 aparte afrekening van afname en teruglevering op actuele uur-/kwartierprijs zonder vaste terugleverkostenschalen.",
+        "verified_2026_fees": {
+          "status": "tarief_2026_verified_2026_12_02",
+          "inkoopvergoeding_teruglevering_eur_kwh": 0.0182,
+          "terugleverkosten_eur_kwh": 0
+        }
+      },
+      {
+        "name": "Tibber",
+        "contract_types": [
+          "dynamisch"
+        ],
+        "source_urls": [
+          "https://tibber.com/nl/energiecontract",
+          "https://support.tibber.com/nl/articles/4669873-salderen-en-terugleveren-bij-tibber"
+        ],
+        "dynamic_pricing_model": "Actuele beursprijs per uur zonder vaste terugleverkostenschalen. Tarief 2026 per 2026-09-01 (geverifieerd 2026-12-02): € 6,99/maand vaste kosten stroom, € 0,0180/kWh inkoopvergoeding bij afname en verkoopvergoeding van € 0,0180/kWh incl. btw op teruglevering.",
+        "post_2027_model": "Vanaf 2027-01-01 vervalt salderen; teruglevering volgt het dynamische uurtarief volgens de geldende contractvoorwaarden.",
+        "verified_2026_fees": {
+          "status": "tarief_2026_verified_2026_12_02",
+          "vaste_leveringskosten_stroom_eur_month": 6.99,
+          "inkoopvergoeding_eur_kwh": 0.018,
+          "verkoopvergoeding_teruglevering_eur_kwh_incl_btw": 0.018
+        }
+      }
+    ]
+  },
+  "thuisbatterij_calculator_parameters": {
+    "verified_reference_baselines": {
+      "direct_solar_self_consumption_without_battery_pct": {
+        "value": 30,
+        "source": "Milieu Centraal (Kenniscentrum Duurzaam Leven)",
+        "url": "https://www.milieucentraal.nl/energie-besparen/zonnepanelen/thuisbatterij-zonne-energie-opslaan"
+      },
+      "reference_solar_system_10_panels": {
+        "annual_generation_kwh": 3500,
+        "avg_june_day_kwh": 15,
+        "avg_december_day_kwh": 2.5,
+        "avg_household_daily_consumption_kwh": 9,
+        "source": "Milieu Centraal"
+      },
+      "typical_battery_specs_milieu_centraal": {
+        "typical_capacity_kwh": 6,
+        "capacity_range_kwh": [
+          2,
+          20
+        ],
+        "predominant_chemistry": "LFP (lithium-ijzerfosfaat)",
+        "plug_in_battery_safety_warning": "Milieu Centraal waarschuwt voor brandrisico bij stekkerbatterijen op een gedeelde groep (NEN 1010 schrijft een aparte groep in de meterkast voor)."
+      },
+      "acm_market_adoption_2026_10": {
+        "registered_batteries_nl": 89000,
+        "registered_capacity_gw": 1.1,
+        "prior_year_capacity_gw": 0.3,
+        "consumer_warning": "ACM startte op 2 november 2026 campagne 'Stop het gesprek. Start je eigen check.' tegen misleidende huis-aan-huis/telefoonverkoop (soms >20.000 euro).",
+        "source_url": "https://www.acm.nl/nl/publicaties/energiemonitor-acm-einde-salderingsregeling-goed-moment-om-energiecontract-te-controleren"
+      }
+    },
+    "btw_reclaim_rules": {
+      "standard_btw_rate": 0.21,
+      "zero_percent_btw_enacted_2027": false,
+      "source_url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/thuisbatterij-btw",
+      "eligibility_conditions": [
+        "Geen deelnemer aan de kleineondernemersregeling (KOR) op het moment van aanschaf en installatie (afmelding gaat in per 1e dag van een kalenderkwartaal; verwerkingstijd 4 weken).",
+        "Gebruik van de thuisbatterij voor in- en verkoop van stroom bij de energiemaatschappij tegen vergoeding.",
+        "Aanwezigheid van een Energie Management Systeem (EMS) waarmee in stroom kan worden gehandeld.",
+        "Dynamisch energiecontract actief voordat de batterij in gebruik wordt genomen.",
+        "Factuur van de batterij en het energiecontract staan op dezelfde naam."
+      ],
+      "revision_period_years": 5,
+      "formulas": {
+        "reclaimable_btw_purchase_rubriek_5b": "purchase_cost_incl_btw - (purchase_cost_incl_btw / 1.21)",
+        "annual_private_use_btw_rubriek_1d_years_1_to_5": "(purchase_cost_excl_btw / 5) * private_use_ratio * 0.21",
+        "quarterly_feed_in_btw_rubriek_1a": "feed_in_compensation_excl_btw * 0.21",
+        "worked_example_belastingdienst": {
+          "purchase_incl_btw_eur": 12100,
+          "purchase_excl_btw_eur": 10000,
+          "reclaimed_btw_eur": 2100,
+          "private_use_ratio": 0.45,
+          "annual_private_use_base_eur": 900,
+          "annual_private_use_btw_eur": 189
+        }
+      }
+    },
+    "user_configurable_calculator_inputs": {
+      "note": "Deze parameters hangen af van merk, installateur, verbruiksprofiel en marktprijzen; geen vaste overheidsnorm — de calculator laat de gebruiker deze aanpassen.",
+      "fields": [
+        "battery_capacity_kwh",
+        "purchase_and_installation_cost_incl_btw_eur",
+        "round_trip_efficiency_ratio",
+        "annual_usable_cycles_or_self_consumption_uplift_pct",
+        "battery_lifespan_years",
+        "annual_degradation_pct",
+        "grid_import_tariff_incl_taxes_eur_kwh",
+        "net_export_value_eur_kwh",
+        "dynamic_epex_arbitrage_spread_eur_kwh",
+        "apply_btw_reclaim_ondernemer_flow"
+      ]
+    }
+  },
+  "isde_2027": {
+    "verified_date": "2026-12-02",
+    "rvo_last_checked": "2026-11-27",
+    "applications_open_datetime": "2027-01-05T12:00:00+01:00",
+    "legal_basis": {
+      "title": "Regeling van de Minister van Klimaat en Groene Groei van 18 november 2026, nr. WJZ/106205062 (wijziging ISDE)",
+      "reference": "Staatscourant 2026, 40906",
+      "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-40906.html",
+      "rvo_changes_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027",
+      "rvo_homeowners_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren"
+    },
+    "thuisbatterij_subsidy_status": {
+      "eligible_under_isde_2027": false,
+      "national_purchase_subsidy_exists": false,
+      "verification_summary": "Geverifieerd op RVO.nl (ISDE voor woningeigenaren en ISDE: wat wijzigt er vanaf 2027, gecontroleerd 27 nov 2026) en Staatscourant 2026, 40906: thuisbatterijen maken geen deel uit van de ISDE-maatregelen in 2026 of 2027. Milieu Centraal bevestigt letterlijk: 'Er wordt geen rijkssubsidie gegeven op de thuisbatterij.'"
+    },
+    "eligible_measures_2027": [
+      {
+        "measure": "Warmtepomp (hybride / all-electric ruimteverwarming of tapwater)",
+        "eligible_in_2027": true,
+        "rvo_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/warmtepomp",
+        "changes_2027": {
+          "lucht_water_per_kw_eur_2026": 225,
+          "lucht_water_per_kw_eur_2027": 120,
+          "a_plus_plus_plus_label_bonus_eur_2026": 200,
+          "a_plus_plus_plus_label_bonus_eur_2027": 250,
+          "smart_control_bonus_eur_2027": 200,
+          "smart_control_protocols": [
+            "EEBus",
+            "S2",
+            "Matter"
+          ],
+          "rvo_worked_example_4kw_a_ppp_smart_2027_eur": 1955,
+          "overgangsregeling_purchase_deadline": "2026-12-31",
+          "overgangsregeling_note": "Aanschaf/getekende offerte t/m 2026-12-31 met installatie in 2027 behoudt 225 EUR/kW (zonder nieuwe 2027-bonussen).",
+          "f_gas_ban_2028_note": "Vanaf 2028 geen subsidie voor monoblock <=50 kW of split <=12 kW met koudemiddel GWP > 150."
+        }
+      },
+      {
+        "measure": "Isolatiemaatregelen (spouwmuur, gevel, bodem, vloer, dak/zolder/vlieringvloer en isolerend glas)",
+        "eligible_in_2027": true,
+        "rvo_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/isolatiemaatregelen",
+        "two_measure_doubling_rule": "Bij 2 of meer isolatiemaatregelen (of combinatie met warmtepomp, zonneboiler of warmtenet) binnen 24 maanden verdubbelt het subsidiebedrag voor isolatie.",
+        "changes_2027": {
+          "spouwmuurisolatie_eur_m2_2026": 5.25,
+          "spouwmuurisolatie_eur_m2_2027": 6,
+          "hr_plus_plus_glas_eur_m2_2026": 25,
+          "hr_plus_plus_glas_eur_m2_2027": 30,
+          "triple_or_vacuum_glas_in_new_frames_eur_m2_2026": 111,
+          "triple_or_vacuum_glas_in_new_frames_eur_m2_2027": 55,
+          "overgangsregeling_triple_vacuum_purchase_deadline": "2026-12-31"
+        }
+      },
+      {
+        "measure": "Zonneboiler",
+        "eligible_in_2027": true,
+        "rvo_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/zonneboiler",
+        "notes": "Collectoren, boilervat en circulatiepomp; installatie door bouwinstallatiebedrijf in woning bouwjaar voor 2019-01-01; tot 3.417 EUR genoemd op RVO-overzichtspagina."
+      },
+      {
+        "measure": "Aansluiting op een warmtenet",
+        "eligible_in_2027": true,
+        "rvo_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/aansluiting-warmtenet"
+      },
+      {
+        "measure": "Ventilatie (alleen in combinatie met een of meer isolatiemaatregelen binnen 24 maanden)",
+        "eligible_in_2027": true,
+        "rvo_url": "https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren/ventilatie"
+      }
+    ],
+    "abolished_measures_2027": [
+      {
+        "measure": "Elektrische kookvoorziening",
+        "eligible_in_2027": false,
+        "abolished_date": "2027-01-01",
+        "source_url": "https://www.rvo.nl/subsidies-financiering/isde/isde-wat-wijzigt-er-2027"
+      }
+    ]
+  }
+}
